@@ -24,5 +24,5 @@ def main():
     print("Environment check completed.")
     print("Report saved to: reports/installed_packages.txt")
     
-if __name__==__main__:
+if __name__=="__main__":
     main()
